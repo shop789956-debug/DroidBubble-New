@@ -1,3 +1,4 @@
+https://github.com/Shikateki/DroidBubble-New.git
 # Droidbubble
 
 Droidbubble is an interactive Dynamic Island overlay for Android, built natively using Kotlin and Jetpack Compose. It positions a smooth, responsive island around your device's camera cutout that adapts in real time to what you are doing on your phone, while staying out of the way of your touches.
